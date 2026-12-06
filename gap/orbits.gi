@@ -1508,8 +1508,8 @@ InstallMethod( MakeSchreierTreeShallow, "for a closed orbit with log",
         AddGeneratorsToOrbit(o,x);
         Info(InfoOrb,2,"Depth is now ",o!.depth);
     od;
-    if tries > 3 then
-        Info(InfoOrb,1,"Giving up, Schreier tree is not shallow.");
+    if o!.depth > l then
+        Info(InfoOrb,2,"Giving up, Schreier tree is not shallow.");
     fi;
   end );
             
