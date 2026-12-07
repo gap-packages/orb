@@ -1,5 +1,9 @@
 This file describes changes in the orb package.
 
+## 5.1.1 (2026-12-07)
+
+- Warn about deep Schreier trees only on failure, and only on InfoOrb level 2
+
 ## 5.1.0 (2026-03-31)
 
 - Once again allow using this package without its kernel extension
