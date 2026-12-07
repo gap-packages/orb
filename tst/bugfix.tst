@@ -91,5 +91,36 @@ true
 gap> IsInt(hf.func(m, hf.data));
 true
 
+# MakeSchreierTreeShallow warns at InfoOrb level 2, and only if it
+# misses the depth; a third attempt that reaches it must not warn
+gap> oldInfoLevel := InfoLevel(InfoOrb);;
+gap> SetInfoLevel(InfoOrb, 1);
+gap> o := Orb([CycleFromList([1..100])], 1, OnPoints,
+>             rec(schreier := true, log := true));;
+gap> Enumerate(o);;
+gap> MakeSchreierTreeShallow(o, 1);
+gap> o!.depth > 1;
+true
+gap> SetInfoLevel(InfoOrb, 2);
+gap> wrong := [];;
+gap> for seed in [1..20] do
+>   Reset(GlobalMersenneTwister, seed);
+>   o := Orb([CycleFromList([1..100])], 1, OnPoints,
+>            rec(schreier := true, log := true));
+>   Enumerate(o);
+>   out := "";
+>   str := OutputTextString(out, false);
+>   SetInfoOutput(InfoOrb, str);
+>   MakeSchreierTreeShallow(o, 3);
+>   CloseStream(str);
+>   UnbindInfoOutput(InfoOrb);
+>   if (PositionSublist(out, "Giving up") <> fail) <> (o!.depth > 3) then
+>     Add(wrong, seed);
+>   fi;
+> od;
+gap> wrong;
+[  ]
+gap> SetInfoLevel(InfoOrb, oldInfoLevel);
+
 #
 gap> STOP_TEST("Orb package: bugfix.tst", 0);
