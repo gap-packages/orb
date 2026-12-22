@@ -38,11 +38,11 @@ implementation of such tree objects providing all these operations.
 
 <P/>
 <Q>Entries</Q> in AVL tree objects are key-value pairs and the sorting
-is done by the key. If all values as <K>true</K> then no memory is
+is done by the key. If all values are <K>true</K> then no memory is
 needed to store the values (see the corresponding behaviour for hash
 tables). The only requirement on the type of the keys is that two
 arbitrary keys must be comparable in the sense that one can decide
-which of them is smaller. If &GAP;s standard comparison operations
+which of them is smaller. If &GAP;'s standard comparison operations
 <M>&lt;</M> and <M>=</M> work for your keys, no further action is
 required, if not, then you must provide your own three-way comparison
 function (see below).
@@ -208,7 +208,7 @@ must be an integer in the range 1 to <M>n+1</M> where <M>n</M> is the
 number of entries in the tree. The new key is inserted before the key which
 currently is stored at index <A>index</A>, so calling with <A>index</A>
 equal to <M>n+1</M> puts the new key at the end. If <A>index</A> is not in
-the corrent range, this function returns <K>fail</K> and the tree remains
+the correct range, this function returns <K>fail</K> and the tree remains
 unchanged.
 <P/>
 <B>Caution:</B> With this function it is possible to put a key into the tree
@@ -254,7 +254,7 @@ stored with the tree.
 <Description>
 The first argument <A>t</A> must be an AVL tree. This function locates the
 index <A>index</A> in the tree and returns the position in the positional
-object, at which the node which hash this index is stored. This position
+object, at which the node which has this index is stored. This position
 will always be divisible by 4. Use the functions <Ref Func="AVLData"/> and
 <Ref Func="AVLValue"/> to access the key and value of the node
 respectively. The function returns <K>fail</K> if the key is not found in
@@ -311,7 +311,7 @@ This is to make AVL trees behave more like lists.
 <Meth Name="Position" Arg="t, key"/>
 <Returns> an integer or <K>fail</K> </Returns>
 <Description>
-This method allows to use the <C>Position</C> operation to locate the index
+This method allows one to use the <C>Position</C> operation to locate the index
 at which the key <A>key</A> is stored in the tree. It does exactly the same
 as <Ref Func="AVLFindIndex"/>. This is to make AVL trees behave more like
 lists.
@@ -322,7 +322,7 @@ lists.
 <Meth Name="Add" Arg="t, key [, index]"/>
 <Returns> nothing </Returns>
 <Description>
-This method allows to use the <C>Add</C> operation to add a key (with
+This method allows one to use the <C>Add</C> operation to add a key (with
 associated value <K>true</K>) to the tree at index <A>index</A>. It does
 exactly the same as <Ref Func="AVLIndexAdd"/>, so the same warning about
 sortedness as there applies! If <A>index</A> is omitted, the key is
@@ -334,9 +334,9 @@ added at the end. This is to make AVL trees behave more like lists.
 <Meth Name="Remove" Arg="t, index"/>
 <Returns> a key </Returns>
 <Description>
-This method allows to use the <C>Remove</C> operation to remove a key from
+This method allows one to use the <C>Remove</C> operation to remove a key from
 the tree at index <A>index</A>. If <A>index</A> is omitted, the last key in
-the tree is remove. This method returns the deleted key or <K>fail</K> if
+the tree is removed. This method returns the deleted key or <K>fail</K> if
 the tree was empty. This is to make AVL trees behave more like lists.
 </Description>
 </ManSection>

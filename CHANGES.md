@@ -79,7 +79,7 @@ This file describes changes in the orb package.
 
 - Renamed the IsClosed filter to IsClosedOrbit, and added a new operation
   IsClosed which simply returns the value of the IsClosedOrbit filter.
-  This allows other packages do also use the name IsClosed.
+  This allows other packages to also use the name IsClosed.
 - Fix hash tables with initial size <= 5 not growing correctly
 - Fix ORB_HashFunctionModWrapper
 - Fix bug in HTGrow causing it to never call ORB_HashFunctionModWrapper
@@ -88,7 +88,7 @@ This file describes changes in the orb package.
 ## 4.7.6 (2016-03-08)
 
 - Move MappingPermListList C implementation from orb to the GAP kernel
-- Fix regression which prevent orb from being used without compilation
+- Fix regression which prevented orb from being used without compilation
 - Some changes to the C code for compatibility with HPC-GAP (resp. ward)
 
 ## 4.7.5 (2016-01-20)
@@ -102,7 +102,7 @@ This file describes changes in the orb package.
 
 - Show an error when the user tries to compute orbits of objects for
   which no ChooseHashFunction method is available. Previously, it would
-  fall back to a "trivial" hash function, which lead to worst-case
+  fall back to a "trivial" hash function, which led to worst-case
   performance.
 - Require GAP >= 4.6
 - Remove Jenkins hash in favor of the Murmur hash built into GAP
@@ -113,7 +113,7 @@ This file describes changes in the orb package.
 ## 4.7.3 (2014-11-08)
 
 - Tweak the build system to avoid potential issues when the source
-  code gets repackages by third parties (e.g. by the GAP team, when
+  code gets repackaged by third parties (e.g. by the GAP team, when
   creating their big package archives)
 - Fix a missing variable initialization, which could cause Enumerate
   (and hence anything using it, such as FindShortGeneratorsOfSubgroup)
@@ -138,7 +138,7 @@ This file describes changes in the orb package.
   provided by newer GAP versions instead of our own. This way,
   if the internal representation for these objects changes
   (as has recently happened), we stay compatible (see issue #3).
-- Fix bug were orb logs were not properly updated if the enumeration
+- Fix bug where orb logs were not properly updated if the enumeration
   stopped early (see issues #4 and #5).
 - Fix bug caused by orbits with seeds (see issue #5).
 - Update and tweak the package build system.
@@ -146,7 +146,7 @@ This file describes changes in the orb package.
 
 ## 4.6 (2013-05-02)
 
-- Fix a one by off bug in FuncMappingPermListList reported by Max Horn.
+- Fix an off by one bug in FuncMappingPermListList reported by Max Horn.
 - Withdraw C versions of PermLeftQuoTransformationNC,
   ImageAndKernelOfTransformation, CanonicalTransSameKernel and
   IsInjectiveTransOnList

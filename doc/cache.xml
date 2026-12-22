@@ -72,7 +72,7 @@ A linked list cache is used as follows: Whenever you compute one of
 the objects you store it in the cache using <Ref Oper="CacheObject"/>
 and retain the linked list node that is returned. The usual place to
 retain it would be in a weak pointer object, such that this reference
-does not prevent the object to be garbage collected. When you next
+does not prevent the object from being garbage collected. When you next
 need this object, you check its corresponding position in the weak
 pointer object, if the reference is still there, you just use it and
 tell the cache that it was used again by calling <Ref
