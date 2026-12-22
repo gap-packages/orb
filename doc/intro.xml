@@ -68,7 +68,7 @@ interface to this code is not yet stable, we chose not to document it
 as of now, in particular because it relies on other not yet published
 packages as of the time of this writing.
 Finally, Chapter <Ref Chap="examples"/>
-shows an instructive examples for the more sophisticated 
+shows instructive examples for the more sophisticated 
 usage of this package.
 </Section>
 

@@ -144,7 +144,7 @@ for the operations
 <Description>
 Returns a list of words in the groups <M>U_*</M> reaching each of the
 suborbits in the orbit-by-suborbit <A>orb</A>. Here a word is
-a list of integers. Positive numbers index generators in following
+a list of integers. Positive numbers index generators in the following
 numbering: The first few numbers are numbers of generators of <M>U_1</M>
 the next few adjacent numbers index the generators of <M>U_2</M> and
 so on until the generators of <M>G</M> in the end. Negative numbers
@@ -175,7 +175,7 @@ not included, ask the setup object for that.
 <Returns> a permutation group </Returns>
 <Description>
 Returns the stabiliser of the starting point of the orbit-by-suborbit
-in <A>orb</A> in form of a permutation group, using the given
+in <A>orb</A> in the form of a permutation group, using the given
 faithful permutation representation in the setup record.
 <P/>
 Note that <Ref Func="OrbitBySuborbit"/> takes the <M>U_i</M>-minimalisation
@@ -379,7 +379,7 @@ of the following form:
 <Returns> <K>true</K> or <K>false</K> </Returns>
 <Description>
 Objects in this category are also in <C>IsComponentObjRep</C>. We describe
-the components, refering to the setup at the beginning of this
+the components, referring to the setup at the beginning of this
 Chapter <Ref Chap="bysuborbit"/>.
 <List>
 <Mark><C>k</C></Mark>
@@ -398,7 +398,7 @@ in their action on various sets. In position <M>i</M> we store all the
 generators for all groups acting on <M>X_i</M>, that is for the groups
 <M>U_1, \ldots, U_i</M> (where position <M>k+1</M> includes the generators
 for <M>G</M>. In each position the generators of all those groups
-are concatentated starting with <M>U_1</M> and ending with <M>U_i</M>.
+are concatenated starting with <M>U_1</M> and ending with <M>U_i</M>.
 </Item>
 <Mark><C>elsinv</C></Mark>
 <Item> The inverses of all the elements in the <C>els</C> component in the
@@ -456,7 +456,7 @@ For <M>z=x</M> we store the stabiliser information as in the case
 <M>i=1</M>.
 <P/>
 This information together with the information in the following
-componente allows the minimalisation function to do its job.
+component allows the minimalisation function to do its job.
 </Item>
 <Mark><C>cosetrecog</C></Mark>
 <Item> 
@@ -604,7 +604,7 @@ orbit-by-suborbit functions. The record has the following components:
         <M>1000</M> saying that after every <M>1000</M> suborbits a message 
         is printed, if the info level is at its default value
         <M>1</M>. If the info level is increased, then this component
-        does no longer affect the printing and all found suborbits
+        no longer affects the printing and all found suborbits
         are reported.
     </Item>
     <Mark><C>TRIESINQUOTIENT</C> and <C>TRIESINWHOLESPACE</C></Mark>
@@ -621,7 +621,7 @@ orbit-by-suborbit functions. The record has the following components:
         <C>TRIESINWHOLESPACE</C> also must be a non-negative integer
         and indicates how often a random vector in the whole space
         is tried. The default values are <M>3</M> and <M>20</M>
-        resepectively.
+        respectively.
         </Item>
 </List>
 
