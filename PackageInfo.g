@@ -135,7 +135,7 @@ Dependencies := rec(
   GAP := ">=4.12",
   NeededOtherPackages := [],
   SuggestedOtherPackages := [["IO",">= 3.3"]],
-  TestPackages := [["cvec",">= 2.7"]],
+  TestPackages := [["cvec",">= 2.7"], ["atlasrep",">= 1.0"]],
   ExternalConditions := []
 ),
 
